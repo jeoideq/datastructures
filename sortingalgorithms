@@ -17,9 +17,29 @@ print(li)
 
 li=[93,38,15,58,39]
 for i in range(0,len(li)):
-    for j in range(0,len(li)-i-1):
-        pass
-    pass
+    for j in range(0,len(li)-1-i):
+        if li[j]>li[j+1]:
+            temp=li[j]
+            li[j]=li[j+1]
+            li[j+1]=temp
+            print(li)
+
+#insertionsort
+
+li[95,23,86,35,24,18]
+j=0
+key=li[1]
+while key<li[j] and j>0:
+    li[j+1]=li[j]
+    j=j-1
+    
+    
+
+
+
+
+
+    
 
 
     
